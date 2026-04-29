@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vendor Dashboard</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<!-- ✅ Navbar -->
+<div class="navbar">
+<h2>Smart Vendor Connect</h2>
+<a href="vendors.html">View Vendors</a>
+<a href="index.html">Logout</a>
+</div>
+
+<div class="dashboard">
+
+<!-- ✅ Sidebar -->
+<div class="sidebar">
+<h3>Menu</h3>
+<a href="#">Dashboard</a>
+<a href="#">Add Vendor</a>
+<a href="#">Orders</a>
+<a href="#">Profile</a>
+</div>
+
+<!-- ✅ Main Content -->
+<div class="main">
+
+<h1>Welcome Vendor 👋</h1>
+
+<!-- ✅ Stats Cards -->
+<div class="cards">
+
+<div class="card">
+<h3>Total Vendors</h3>
+<p>25</p>
+</div>
+
+<div class="card">
+<h3>Total Orders</h3>
+<p>10</p>
+</div>
+
+<div class="card">
+<h3>Rating</h3>
+<p>4.5 ⭐</p>
+</div>
+
+</div>
+
+<!-- ✅ Vendor Table -->
+<h2>Vendor List</h2>
+
+<table>
+<tr>
+<th>Name</th>
+<th>Service</th>
+<th>Location</th>
+<th>Status</th>
+</tr>
+
+<tr>
+<td>Rahman Repair</td>
+<td>Mobile</td>
+<td>Bangalore</td>
+<td>Active</td>
+</tr>
+
+<tr>
+<td>Ravi Tailor</td>
+<td>Tailor</td>
+<td>Mysore</td>
+<td>Active</td>
+</tr>
+
+</table>
+
+<br>
+
+<button onclick="addVendor()">Add Vendor</button>
+
+</div>
+
+</div>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
